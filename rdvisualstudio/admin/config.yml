@@ -1,0 +1,54 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+
+collections:
+  - name: "site"
+    label: "Site Content"
+    files:
+
+      - name: "hero"
+        label: "Hero Section"
+        file: "_data/site.json"
+        fields:
+          - label: "Hero"
+            name: "hero"
+            widget: "object"
+            fields:
+              - { label: "Title Line 1 (gold)", name: "title_gold_1", widget: "string" }
+              - { label: "Title Line 2 (normal)", name: "title_normal", widget: "string" }
+              - { label: "Title Line 3 (gold)", name: "title_gold_2", widget: "string" }
+              - { label: "Location Line", name: "location_line", widget: "string" }
+              - { label: "Subtitle Paragraph", name: "subtitle", widget: "text" }
+          - label: "Credentials Strip"
+            name: "credentials"
+            widget: "list"
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Subtitle", name: "subtitle", widget: "string" }
+              - { label: "Gold Highlight", name: "highlight", widget: "boolean", default: false }
+          - label: "About Section"
+            name: "about"
+            widget: "object"
+            fields:
+              - { label: "Bio Text", name: "bio", widget: "text" }
+              - { label: "Location", name: "location", widget: "string" }
+          - label: "Contact Details"
+            name: "contact"
+            widget: "object"
+            fields:
+              - { label: "Email", name: "email", widget: "string" }
+              - { label: "LinkedIn URL", name: "linkedin", widget: "string" }
+              - { label: "Instagram URL", name: "instagram", widget: "string" }
+              - { label: "Portfolio URL", name: "portfolio", widget: "string" }
+              - { label: "Availability", name: "availability", widget: "string" }
+          - label: "Video Links"
+            name: "videos"
+            widget: "list"
+            fields:
+              - { label: "Video Title", name: "title", widget: "string" }
+              - { label: "Subtitle", name: "subtitle", widget: "string" }
+              - { label: "YouTube URL", name: "url", widget: "string" }

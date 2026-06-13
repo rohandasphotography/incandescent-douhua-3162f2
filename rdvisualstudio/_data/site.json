@@ -1,0 +1,74 @@
+{
+  "hero": {
+    "title_gold_1": "Product Photographer,",
+    "title_normal": "Videographer &",
+    "title_gold_2": "Content Creator",
+    "location_line": "Available for Commercial Work  ·  London based",
+    "subtitle": "8+ years creating e-commerce imagery, commercial video and brand content. Netflix camera operator. MSc Digital Design & Branding, Brunel University London."
+  },
+  "credentials": [
+    {
+      "title": "Netflix Credit",
+      "subtitle": "Camera Operator — Vir Das, London",
+      "highlight": true
+    },
+    {
+      "title": "PM Modi Coverage",
+      "subtitle": "High-profile events, London",
+      "highlight": false
+    },
+    {
+      "title": "E-commerce Production",
+      "subtitle": "Keplin Group Limited",
+      "highlight": false
+    },
+    {
+      "title": "Live Broadcast",
+      "subtitle": "OBS · ATEM · Multi-camera",
+      "highlight": false
+    },
+    {
+      "title": "MSc Design & Branding",
+      "subtitle": "Brunel University London",
+      "highlight": false
+    }
+  ],
+  "about": {
+    "bio": "Commercial photographer, videographer and content creator with over 8 years of professional experience. Netflix camera operator. Covered high-profile events involving PM Modi, MEA Jaishankar and Finance Minister Sitaraman in London. Previously worked with ABP, Aajtak and Vodafone in India.",
+    "location": "Uxbridge / London, UK"
+  },
+  "contact": {
+    "email": "rohandas.photography@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/rohandas",
+    "instagram": "https://www.instagram.com/rdvisualstudios",
+    "portfolio": "https://rohandas.myportfolio.com",
+    "availability": "Open to freelance, contract & full-time"
+  },
+  "videos": [
+    {
+      "title": "Law Firm Intern Experience",
+      "subtitle": "Corporate Video — Exposure London",
+      "url": "https://youtu.be/akR_0IRQIwc"
+    },
+    {
+      "title": "Starck Uberoi Office Tour",
+      "subtitle": "Corporate, Brentford",
+      "url": "https://youtu.be/-pUvUUPc378"
+    },
+    {
+      "title": "CREP",
+      "subtitle": "Commercial Production",
+      "url": "https://youtu.be/iT0Ox21bZg8"
+    },
+    {
+      "title": "Attar — A Natural Alternative",
+      "subtitle": "Commercial Product Video",
+      "url": "https://youtu.be/1HlF4m7mw1M"
+    },
+    {
+      "title": "Symphony of the Silence",
+      "subtitle": "Event Coverage",
+      "url": "https://youtu.be/m0T_0XM8TQk"
+    }
+  ]
+}
